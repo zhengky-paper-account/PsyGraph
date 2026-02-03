@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pth
+*.pt
+*.ckpt
+checkpoint/
+checkpoints/
+data/
+datasets/
+.DS_Store
+Thumbs.db
